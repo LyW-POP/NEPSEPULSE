@@ -1,0 +1,6 @@
+{
+  "name": "NEPSE Pulse",
+  "description": "Live Nepal Stock Exchange (NEPSE) market desk with web-grounded company history, recent price swings, and probabilistic AI forecasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
